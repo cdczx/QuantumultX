@@ -1,0 +1,37 @@
+# OpenAI
+
+host-suffix, chatgpt.com, RC-AI
+host-suffix, openai.com, RC-AI
+host-suffix, oaistatic.com, RC-AI
+host-suffix, oaiusercontent.com, RC-AI
+host, chatgpt.livekit.cloud, RC-AI
+host, openai-api.arkoselabs.com, RC-AI
+host, production-openaicom-storage.azureedge.net, RC-AI
+host, openaicom.imgix.net, RC-AI
+# Claude
+
+host-suffix, claude.ai, RC-AI
+host-suffix, claude.com, RC-AI
+host-suffix, anthropic.com, RC-AI
+host-suffix, claudeusercontent.com, RC-AI
+# Google-AI-Studio
+
+host, aistudio.google.com, RC-AI
+host, makersuite.google.com, RC-AI
+host, generativelanguage.googleapis.com, RC-AI
+host, alkalimakersuite-pa.clients6.google.com, RC-AI
+# TikTok-国际版
+
+host-suffix, tiktok.com, RC-AI
+host-suffix, tiktokcdn.com, RC-AI
+host-suffix, tiktokcdn-us.com, RC-AI
+host-suffix, tiktokv.com, RC-AI
+host-suffix, tiktokv.us, RC-AI
+host-suffix, tiktokd.net, RC-AI
+host-suffix, tiktokd.org, RC-AI
+host-suffix, tik-tokapi.com, RC-AI
+host-suffix, muscdn.com, RC-AI
+host-suffix, musical.ly, RC-AI
+host-suffix, ttwebview.com, RC-AI
+host, p16-tiktokcdn-com.akamaized.net, RC-AI
+host, lf16-effectcdn.byteeffecttos-g.com, RC-AI
