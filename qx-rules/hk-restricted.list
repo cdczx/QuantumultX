@@ -1,37 +1,37 @@
 # OpenAI
 
-host-suffix, chatgpt.com, RC-AI
-host-suffix, openai.com, RC-AI
-host-suffix, oaistatic.com, RC-AI
-host-suffix, oaiusercontent.com, RC-AI
-host, chatgpt.livekit.cloud, RC-AI
-host, openai-api.arkoselabs.com, RC-AI
-host, production-openaicom-storage.azureedge.net, RC-AI
-host, openaicom.imgix.net, RC-AI
+host-suffix, chatgpt.com, RC-AI, force-cellular
+host-suffix, openai.com, RC-AI, force-cellular
+host-suffix, oaistatic.com, RC-AI, force-cellular
+host-suffix, oaiusercontent.com, RC-AI, force-cellular
+host, chatgpt.livekit.cloud, RC-AI, force-cellular
+host, openai-api.arkoselabs.com, RC-AI, force-cellular
+host, production-openaicom-storage.azureedge.net, RC-AI, force-cellular
+host, openaicom.imgix.net, RC-AI, force-cellular
 # Claude
 
-host-suffix, claude.ai, RC-AI
-host-suffix, claude.com, RC-AI
-host-suffix, anthropic.com, RC-AI
-host-suffix, claudeusercontent.com, RC-AI
+host-suffix, claude.ai, RC-AI, force-cellular
+host-suffix, claude.com, RC-AI, force-cellular
+host-suffix, anthropic.com, RC-AI, force-cellular
+host-suffix, claudeusercontent.com, RC-AI, force-cellular
 # Google-AI-Studio
 
-host, aistudio.google.com, RC-AI
-host, makersuite.google.com, RC-AI
-host, generativelanguage.googleapis.com, RC-AI
-host, alkalimakersuite-pa.clients6.google.com, RC-AI
+host, aistudio.google.com, RC-AI, force-cellular
+host, makersuite.google.com, RC-AI, force-cellular
+host, generativelanguage.googleapis.com, RC-AI, force-cellular
+host, alkalimakersuite-pa.clients6.google.com, RC-AI, force-cellular
 # TikTok-国际版
 
-host-suffix, tiktok.com, RC-AI
-host-suffix, tiktokcdn.com, RC-AI
-host-suffix, tiktokcdn-us.com, RC-AI
-host-suffix, tiktokv.com, RC-AI
-host-suffix, tiktokv.us, RC-AI
-host-suffix, tiktokd.net, RC-AI
-host-suffix, tiktokd.org, RC-AI
-host-suffix, tik-tokapi.com, RC-AI
-host-suffix, muscdn.com, RC-AI
-host-suffix, musical.ly, RC-AI
-host-suffix, ttwebview.com, RC-AI
-host, p16-tiktokcdn-com.akamaized.net, RC-AI
-host, lf16-effectcdn.byteeffecttos-g.com, RC-AI
+host-suffix, tiktok.com, RC-AI, force-cellular
+host-suffix, tiktokcdn.com, RC-AI, force-cellular
+host-suffix, tiktokcdn-us.com, RC-AI, force-cellular
+host-suffix, tiktokv.com, RC-AI, force-cellular
+host-suffix, tiktokv.us, RC-AI, force-cellular
+host-suffix, tiktokd.net, RC-AI, force-cellular
+host-suffix, tiktokd.org, RC-AI, force-cellular
+host-suffix, tik-tokapi.com, RC-AI, force-cellular
+host-suffix, muscdn.com, RC-AI, force-cellular
+host-suffix, musical.ly, RC-AI, force-cellular
+host-suffix, ttwebview.com, RC-AI, force-cellular
+host, p16-tiktokcdn-com.akamaized.net, RC-AI, force-cellular
+host, lf16-effectcdn.byteeffecttos-g.com, RC-AI, force-cellular
