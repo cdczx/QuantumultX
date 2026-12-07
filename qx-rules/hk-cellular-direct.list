@@ -1,6 +1,9 @@
 # HK cellular direct: confirmed service domains; do not add broad Apple/CDN suffixes.
 # BOCHK: https://its.bochk.com/login/ibs_lgn_index_e.jsp
 host-suffix, bochk.com, direct, force-cellular
+# CNCBI personal/business web banking (official hostname; not the inMotion backend).
+# https://www.cncbinternational.com/online-security/en/index.jsp
+host, ibanking.cncbinternational.com, direct, force-cellular
 # Apple Siri/dictation and Private Cloud Compute; not the ChatGPT extension relay.
 # https://support.apple.com/en-us/101555#apple-intelligence-siri-and-search
 host, guzzoni.apple.com, direct, force-cellular
