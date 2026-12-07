@@ -2,6 +2,12 @@
 # Derived from blackmatrix7/ios_rule_script, modified GPL-2.0 source.
 # Source: https://github.com/blackmatrix7/ios_rule_script/blob/4448e02fd1149a51f9291ba89e259d8d1ed512a7/rule/QuantumultX/China/China.list
 # Kept exact hosts / suffixes; filtered shared/global domains, IP ranges and broad patterns.
+# Regional audit: 2026-12-07. Remove BOCHK, ICBC Singapore and verified non-mainland Huawei Cloud regions; shared huaweicloud.com suffix also removed.
+# BOCHK: https://its.bochk.com/login/ibs_lgn_index_e.jsp
+# ICBC Singapore: https://www.icbc.com.sg/en/page/1104001553906044928.html
+# Huawei Cloud: https://support.huaweicloud.com/intl/en-us/api-cdm/endpoint.html
+# Huawei Cloud: https://support.huaweicloud.com/intl/en-us/usermanual-iam5/iam_01_1334.html
+# License: qx-rules/LICENSE-GPL-2.0.txt
 host, analytics.strava.com, RC-Mainland
 host, cdn.angruo.com, RC-Mainland
 host, client.amplifi.com, RC-Mainland
@@ -311,7 +317,6 @@ host-suffix, acwing.com, RC-Mainland
 host-suffix, admin5.com, RC-Mainland
 host-suffix, adobesc.com, RC-Mainland
 host-suffix, adxvip.com, RC-Mainland
-host-suffix, af-south-1.myhuaweicloud.com, RC-Mainland
 host-suffix, afdian.net, RC-Mainland
 host-suffix, afdiancdn.com, RC-Mainland
 host-suffix, afp.adchina.com, RC-Mainland
@@ -434,9 +439,6 @@ host-suffix, antutu.com, RC-Mainland
 host-suffix, anxia.com, RC-Mainland
 host-suffix, aotrip.net, RC-Mainland
 host-suffix, aoyou.com, RC-Mainland
-host-suffix, ap-southeast-1.myhuaweicloud.com, RC-Mainland
-host-suffix, ap-southeast-2.myhuaweicloud.com, RC-Mainland
-host-suffix, ap-southeast-3.myhuaweicloud.com, RC-Mainland
 host-suffix, apaas-zone-test.com, RC-Mainland
 host-suffix, apabi.com, RC-Mainland
 host-suffix, apcdns.net, RC-Mainland
@@ -589,7 +591,6 @@ host-suffix, boccfc.cc, RC-Mainland
 host-suffix, bocfullertonbank.com, RC-Mainland
 host-suffix, bocgi.com, RC-Mainland
 host-suffix, bocgins.com, RC-Mainland
-host-suffix, bochk.com, RC-Mainland
 host-suffix, bocichina.com, RC-Mainland
 host-suffix, bocifunds.com, RC-Mainland
 host-suffix, bocigroup.com, RC-Mainland
@@ -1598,7 +1599,6 @@ host-suffix, huaweicloud-dns.net, RC-Mainland
 host-suffix, huaweicloud-dns.org, RC-Mainland
 host-suffix, huaweicloud-smn.com, RC-Mainland
 host-suffix, huaweicloud-smn.net, RC-Mainland
-host-suffix, huaweicloud.com, RC-Mainland
 host-suffix, huaweicloudapis.com, RC-Mainland
 host-suffix, huaweicloudlive.com, RC-Mainland
 host-suffix, huaweiief.com, RC-Mainland
@@ -1669,7 +1669,6 @@ host-suffix, icbc.com.mx, RC-Mainland
 host-suffix, icbc.com.pe, RC-Mainland
 host-suffix, icbc.com.pk, RC-Mainland
 host-suffix, icbc.com.qa, RC-Mainland
-host-suffix, icbc.com.sg, RC-Mainland
 host-suffix, icbc.com.vn, RC-Mainland
 host-suffix, icbc.de, RC-Mainland
 host-suffix, icbc.eu, RC-Mainland
@@ -2064,8 +2063,6 @@ host-suffix, kuqin.com, RC-Mainland
 host-suffix, kuyiso.com, RC-Mainland
 host-suffix, kuyunbo.club, RC-Mainland
 host-suffix, kwaizt.com, RC-Mainland
-host-suffix, la-north-2.myhuaweicloud.com, RC-Mainland
-host-suffix, la-south-2.myhuaweicloud.com, RC-Mainland
 host-suffix, lady8844.com, RC-Mainland
 host-suffix, lagou.com, RC-Mainland
 host-suffix, laiwang.com, RC-Mainland
@@ -2381,7 +2378,6 @@ host-suffix, myyx618.com, RC-Mainland
 host-suffix, myzaker.com, RC-Mainland
 host-suffix, mzres.com, RC-Mainland
 host-suffix, mzstatic.com, RC-Mainland
-host-suffix, na-mexico-1.myhuaweicloud.com, RC-Mainland
 host-suffix, nagcloudcs.com, RC-Mainland
 host-suffix, naixuecha.com, RC-Mainland
 host-suffix, nanyangpt.com, RC-Mainland
@@ -2704,7 +2700,6 @@ host-suffix, runsheng.com, RC-Mainland
 host-suffix, rzrc114.com, RC-Mainland
 host-suffix, s-microsoft.com, RC-Mainland
 host-suffix, s-reader.com, RC-Mainland
-host-suffix, sa-brazil-1.myhuaweicloud.com, RC-Mainland
 host-suffix, saasops.tech, RC-Mainland
 host-suffix, saayaa.com, RC-Mainland
 host-suffix, sagepub.com, RC-Mainland

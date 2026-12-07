@@ -8,6 +8,15 @@ host, chatgpt.livekit.cloud, RC-AI, force-cellular
 host, openai-api.arkoselabs.com, RC-AI, force-cellular
 host, production-openaicom-storage.azureedge.net, RC-AI, force-cellular
 host, openaicom.imgix.net, RC-AI, force-cellular
+# ChatGPT app/web dependencies (dedicated domains only).
+# https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps
+host-suffix, oaistatsig.com, RC-AI, force-cellular
+host, cdn.openaimerge.com, RC-AI, force-cellular
+# Apple Intelligence Extensions: exact relay observed in ChatGPT integration; not all Apple traffic.
+# https://support.apple.com/en-us/101555#apple-intelligence-siri-and-search
+# https://www.lumia.security/blog/hide-seek-chatgpt-where-are-my-files
+host, apple-relay.apple.com, RC-AI, force-cellular
+
 # Claude
 
 host-suffix, claude.ai, RC-AI, force-cellular
